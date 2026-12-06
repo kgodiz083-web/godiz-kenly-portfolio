@@ -31,7 +31,8 @@ function renderHero(person) {
     el("div", { class: "hero-text" },
       el("h1", { text: person.name }),
       el("p", { class: "role", text: person.title }),
-      el("p", { class: "tagline", text: person.tagline })
+      el("p", { class: "tagline", text: person.tagline }),
+      el("a", { class: "btn", href: person.ctaLink, text: person.ctaText })
     )
   );
 }
@@ -107,6 +108,33 @@ function renderFooter(person) {
   );
 }
 
+function setupTheme() {
+  const button = $("#theme-btn");
+
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    button.textContent = theme === "dark" ? "Light mode" : "Dark mode";
+  }
+
+  let saved = null;
+  try {
+    saved = localStorage.getItem("theme");
+  } catch (error) {
+    // Storage can be blocked, so the page simply uses the default theme
+  }
+  applyTheme(saved === "light" ? "light" : "dark");
+
+  button.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(next);
+    try {
+      localStorage.setItem("theme", next);
+    } catch (error) {
+      // Ignore: the theme still changes, it just won't be remembered
+    }
+  });
+}
+
 async function loadPortfolio() {
   try {
     const response = await fetch(DATA_URL);
@@ -138,4 +166,5 @@ async function loadPortfolio() {
   }
 }
 
+setupTheme();
 loadPortfolio();

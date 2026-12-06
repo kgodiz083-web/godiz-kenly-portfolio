@@ -1,0 +1,65 @@
+{
+  "personalInfo": {
+    "name": "Kenly N. Godiz",
+    "title": "IT Student | Aspiring Web Designer",
+    "tagline": "Learning to build web projects one at a time.",
+    "profileImage": "images/profile.png",
+    "profileAlt": "Portrait of Kenly Godiz in a light blue striped shirt",
+    "email": "kgodiz083@gmail.com",
+    "about": {
+      "introduction": "I am a BSIT student at Caraga State University, eager to learn and to explore my skills more deeply in the IT industry.",
+      "background": "I finished Senior High School in the HUMSS strand at Agusan National High School, then started Information Technology at Caraga State University in 2024.",
+      "goals": "I want to excel in this field and put my knowledge to work in real-world scenarios.",
+      "interests": ["Web Design", "Building Websites", "Gaming", "Music"]
+    }
+  },
+  "socialLinks": [
+    { "name": "GitHub", "url": "https://github.com/kgodiz083-web" },
+    { "name": "Facebook", "url": "https://www.facebook.com/kenz.zawarudo" }
+  ],
+  "skills": [
+    { "category": "Web Development", "items": ["HTML", "CSS", "JavaScript"] },
+    { "category": "Programming", "items": ["C", "Java", "Python"] },
+    { "category": "Tools", "items": ["VS Code", "GitHub", "Figma"] }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2024 - Present",
+      "description": "Currently a BSIT student, learning programming and web development through class activities."
+    },
+    {
+      "institution": "Agusan National High School",
+      "program": "Senior High School, Humanities and Social Sciences (HUMSS)",
+      "years": "2021 - 2023",
+      "description": "Completed senior high school in the HUMSS strand."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Personal Profile Website",
+      "description": "My first website: a three-page personal site with a home page, a biodata page, and a contact page, built with plain HTML and CSS.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Home page of my first website showing my photo and the text I am Kenly N. Godiz",
+      "technologies": ["HTML", "CSS"],
+      "link": "https://kgodiz083-web.github.io/first-website/"
+    },
+    {
+      "title": "Pretrained CNN Architectures Explorer",
+      "description": "A class laboratory exercise where seven pretrained CNNs were loaded in PyTorch, used to classify sample images, and compared by size and speed.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Cover image for the Pretrained CNN Architectures Explorer laboratory",
+      "technologies": ["Python", "PyTorch"],
+      "link": "https://colab.research.google.com/drive/1vMhrhbhUyvwyxKJ2FEAgwLEzkUsxw7LA"
+    },
+    {
+      "title": "CNN Transfer Learning and Rank-N Accuracy",
+      "description": "A class laboratory exercise where four pretrained CNNs were adapted to CIFAR-10 and compared by Rank-1 and Rank-5 accuracy.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Cover image for the CNN Transfer Learning laboratory",
+      "technologies": ["Python", "PyTorch"],
+      "link": "https://colab.research.google.com/drive/1k60hyNj4iVxvB5hvbtzTLQ4rXr4mfObs"
+    }
+  ]
+}

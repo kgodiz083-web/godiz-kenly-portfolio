@@ -3,6 +3,8 @@
     "name": "Kenly N. Godiz",
     "title": "IT Student | Aspiring Web Designer",
     "tagline": "Learning to build web projects one at a time.",
+    "ctaText": "View my projects",
+    "ctaLink": "#projects",
     "profileImage": "images/profile.png",
     "profileAlt": "Portrait of Kenly Godiz in a light blue striped shirt",
     "email": "kgodiz083@gmail.com",
